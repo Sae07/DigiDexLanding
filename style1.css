@@ -1,0 +1,378 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    background-color: #4b79a1;
+    color: white;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #dfffd6;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.btn {
+    background-color: #f44336;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Main Section */
+.hero {
+    background-color: #e8f5e9;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 2px solid #ddd;
+}
+
+.hero-layout {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.footer-layout {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-about,
+.footer-links,
+.footer-social {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #ccc;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-description {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-links ul,
+.social-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li,
+.social-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a,
+.social-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover,
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    color: #bbb;
+    margin-top: 10px;
+}
+
+/* Pricing Section */
+.pricing {
+    padding: 60px 0; /* Tambahkan ruang lebih di atas dan bawah */
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+.pricing .section-title {
+    font-size: 32px; /* Ukuran lebih besar untuk menarik perhatian */
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: bold;
+    line-height: 1.4; /* Memberikan ruang antar baris */
+}
+
+.pricing-description {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px; /* Tambahkan jarak setelah deskripsi */
+    max-width: 700px; /* Batasi lebar untuk teks agar lebih mudah dibaca */
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6; /* Jarak antar baris lebih nyaman */
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Jarak antar kartu */
+    flex-wrap: wrap; /* Kartu akan menyesuaikan jika layar kecil */
+}
+
+.pricing-card {
+    background-color: #fff;
+    border-radius: 12px; /* Sudut lebih membulat */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Shadow lebih lembut */
+    padding: 25px;
+    text-align: left;
+    flex: 1;
+    max-width: 320px; /* Batasi lebar maksimal */
+    min-width: 280px; /* Batasi lebar minimal */
+    margin: 0 auto; /* Pusatkan kartu jika ruang terbatas */
+}
+
+.pricing-title {
+    font-size: 22px; /* Ukuran lebih besar untuk judul paket */
+    color: #333;
+    margin-bottom: 20px; /* Tambahkan jarak di bawah judul */
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase; /* Huruf kapital untuk penekanan */
+    letter-spacing: 1px; /* Memberikan efek ruang antar huruf */
+}
+
+.pricing-price {
+    font-size: 28px; /* Harga lebih menonjol */
+    color: #57c0e8;
+    margin-bottom: 25px; /* Jarak lebih besar di bawah harga */
+    font-weight: bold;
+    text-align: center;
+}
+
+.pricing-features {
+    list-style-type: disc;
+    padding-left: 20px; /* Jarak lebih baik untuk daftar */
+    margin-bottom: 30px; /* Tambahkan ruang di bawah daftar fitur */
+    color: #555;
+}
+
+.pricing-features li {
+    font-size: 16px; /* Ukuran teks fitur */
+    margin-bottom: 10px; /* Jarak antar fitur */
+    line-height: 1.6; /* Jarak antar baris untuk keterbacaan */
+}
+
+.btn-pricing {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 25px; /* Ukuran tombol lebih proporsional */
+    background-color: #57c0e8;
+    color: #fff;
+    border-radius: 8px; /* Sudut tombol lebih membulat */
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin: 0 auto; /* Pusatkan tombol */
+}
+
+.btn-pricing:hover {
+    background-color: #3baed4;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .pricing-cards {
+        flex-direction: column; /* Tampilkan kartu secara vertikal */
+        align-items: center;
+    }
+
+    .pricing-card {
+        max-width: 100%; /* Gunakan seluruh lebar layar */
+    }
+}
+
+/* Time Dashboard */
+.time-dashboard {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.chart-container {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#usageChart {
+    max-width: 80%; /* Membuat chart lebih kecil */
+    height: auto; /* Menyesuaikan tinggi chart */
+}
+
+/* Forum */
+.forum {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.forum-topics {
+    display: flex;
+    flex-wrap: wrap; /* Membungkus item jika layar kecil */
+    gap: 15px; /* Jarak antar kartu */
+}
+
+.forum-topics ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.forum-topics li {
+    margin-bottom: 10px;
+}
+
+.forum-topics a {
+    text-decoration: none;
+    color: #333;
+}
+
+.forum-topics a:hover {
+    color: #57c0e8;
+}
+
+.forum-topics .topic-card {
+    background-color: #f7f7f7;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    max-width: 250px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Offline Activities */
+.offline-activities {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.activities-list {
+    display: flex;
+    flex-wrap: wrap; /* Membungkus item jika layar kecil */
+    gap: 15px;
+    justify-content: center;
+}
+
+.activities-list .activity-card {
+    background-color: #f7f7f7;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 250px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Daily Challenges (Tambahan untuk banyak tantangan) */
+.daily-challenges .challenges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.daily-challenges .challenge-card {
+    max-width: 280px;
+    flex: 1 1 calc(33.333% - 30px); /* Untuk tampilan tiga kartu per baris */
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .daily-challenges .challenge-card {
+        flex: 1 1 calc(50% - 20px); /* Dua kartu per baris pada layar kecil */
+    }
+}
+
+@media (max-width: 480px) {
+    .daily-challenges .challenge-card {
+        flex: 1 1 100%; /* Satu kartu per baris pada layar sangat kecil */
+    }
+}
+
+
